@@ -14,7 +14,7 @@
 </head>
 
 <body>
-    <main>
+    <main class="card">
         <section class="panel">
             <h2>¡Bienvenido!</h2>
             <p>Crea tu cuenta y empieza a formar parte de nuestra comunidad</p>
@@ -22,14 +22,16 @@
         <section class="form-box">
             <h1>Crear cuenta</h1>
             <form action="">
-                <input type="Texto" placeholder="Nombre">
-                <input type="Email" placeholder="Email">
-                <input type="Contraseña" placeholder="Contraseña">
+                <input type="Texto" placeholder="Nombre" class="datos">
+                <input type="Email" placeholder="Email" class="datos">
+                <input type="Contraseña" placeholder="Contraseña" class="datos">
+                <div class="terms">
                 <input type="checkbox">
                 <label for="terminos">Acepto los términos</label>
-                <input type="submit" value="Submit">
+                </div>
+                <input type="submit" value="Submit" class="button">
             </form>
-            <p>¿Ya tienes cuenta? <a href="./login.html">Inicia sesión</a></p>
+            <p class="switch">¿Ya tienes cuenta? <a href="./login.html" class="link">Inicia sesión</a></p>
         </section>
     </main>
 </body>
